@@ -12,21 +12,27 @@ Este documento descreve os detalhes sobre as características do software Escola
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
 ## 2.2 Instrução do problema
-| O problema seria | a dificuldade no controle das informações quanto à vida acadêmica dos alunos |
+| **O problema seria** | **A dificuldade no controle das informações quanto à vida acadêmica dos alunos** |
 | ------------- | ------------- |
-| que afeta  | Servidores e alunos  |
-| cujo impacto é  | Atrasar aulas, perca de chaves, não ter limpeza, trocar de fechadura, não saber quem está com a chave  |
-|e uma boa solução seria| Sistema de cadastro e controle de informações dos alunos |
+| **Que afeta**  | Servidores e alunos  |
+| **Cujo impacto é**  | Atrasar aulas, perca de chaves, não ter limpeza, trocar de fechadura, não saber quem está com a chave  |
+|**E uma boa solução seria**| Sistema de cadastro e controle de informações dos alunos |
 ## 2.3 Instrução de posição do produto
-| Para | o corpo docente e responsáveis |
+| **Para** | **o corpo docente e responsáveis** |
 | ------------- | ------------- |
-| que  |   |
-| o(a)  |   |
-|diferente do|  |
-|nosso produto|  |
+|**Que** | Necessitam de uma ferramenta para o controle da posse de chaves  |
+| **O(a)**  | Controle de Chaves é uma aplicação web  |
+| **Que**  |  Faz o controle e acompanhamento da posse de chaves |
+|**Diferente do**| Método manual de registrar os portadores das chaves no papel |
+|**Nosso produto**| É um alternativa gratuita e funcional para o problema existente. |
 # 3. Descrições da parte interessada e do usuário
 
 ## 3.1 Resumo da parte interessada
+| **Nome** | **Descrição** |**Descrição** |
+| ------------- | ------------- |
+| **Que afeta**  | Servidores e alunos  |
+| **Cujo impacto é**  | Atrasar aulas, perca de chaves, não ter limpeza, trocar de fechadura, não saber quem está com a chave  |
+|**E uma boa solução seria**| Sistema de cadastro e controle de informações dos alunos |
 
 ## 3.2 Principais necessidades da parte interessada
 
