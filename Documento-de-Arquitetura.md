@@ -16,7 +16,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Coordenador | registras alunos autorizados |
 | Guarda | registrar posse das chaves |
 
-##2.2 Descrições de Casos de Uso
+## 2.2 Descrições de Casos de Uso
 | Casos de uso  | Descrição  |
 | ------------- | ------------- |
 | UC01 - Levar chaves para casa | Registrar advertência para a pessoa |
