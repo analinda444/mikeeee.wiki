@@ -6,8 +6,7 @@ Este documento possui como finalidade a elucidação de questões relacionadas a
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2. Visão dos Casos de Uso
-![](https://i.pinimg.com/564x/51/d1/97/51d197434f4ccc35a3708b9217a58266.jpg)
-
+![image](https://github.com/analinda444/mikeeee/assets/144691385/812cb582-0b8d-4317-b3a7-42ac6ff7b1b5)
 ## 2.1 Atores de Casos de Uso
 | Ator  | Descrição  |
 | ------------- | ------------- |
