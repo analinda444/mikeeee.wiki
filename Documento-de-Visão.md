@@ -28,13 +28,18 @@ Este documento descreve os detalhes sobre as características do software Escola
 # 3. Descrições da parte interessada e do usuário
 
 ## 3.1 Resumo da parte interessada
-| **Nome** | **Descrição** |**Descrição** |
-| ------------- | ------------- |
-| **Que afeta**  | Servidores e alunos  |
-| **Cujo impacto é**  | Atrasar aulas, perca de chaves, não ter limpeza, trocar de fechadura, não saber quem está com a chave  |
-|**E uma boa solução seria**| Sistema de cadastro e controle de informações dos alunos |
+| **Nome** | **Descrição** |**Responsabilidade** |
+| ------------- | ------------- |------------- |
+| **Equipe de desenvolvimento**  | Estudantes do Instituto Federal do Piauí Campus Angical da disciplina de APS  | Desenvolver e Implementar o software.  |
+| **Equipe de Gestão de Projeto**  | Estudantes do Instituto Federal do Piauí Campus Angical da disciplina de APS  | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.  |
+|**Clientes**| Centro de Ensino Médio do IFPI Campus Angical | Disponibilizar dados sobre a posse das chaves  |
 
 ## 3.2 Principais necessidades da parte interessada
+| **Necessidade** | **Prioridade** |**Interesses** |**Solução atual** |**Solução proposta** |
+| ------------- | ------------- |------------- |------------- |------------- |
+| Identificar a posse da chaves  | Alta  | Manter o controle da posse de chaves dentro do Campus  | Método manual, registrando no papel  | No software, mostrar as pessoas que estão com as chaves |
+| Transferir a posse de chaves  | Alta  | Passar a posse das chaves para outra pessoa  | Ir até a pessoa e ter que avisar o guarda que outra pessoa vai devolver as chaves | No software, marcar a pessoa para quem está repassando a chave |
+|Autorizar a posse de chaves| Alta | Autorizar alguém a poder pegar uma ou mais chaves | Autorização verbal ou escrita | No software, o monitor ou o professor ter a opção de marcar alguém para pegar a chave e até quando essa pessoa poderá pegar |
 
 # 4 Visão geral do produto
 ## Perspectiva do produto
