@@ -6,7 +6,7 @@ Este documento possui como finalidade a elucidação de questões relacionadas a
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2. Visão dos Casos de Uso
-![](https://i.pinimg.com/564x/76/96/bf/7696bf8e7429abadf930bae4a1413f6a.jpg)
+![](https://i.pinimg.com/564x/9a/54/a4/9a54a42449153872bedc236d429872b6.jpg)
 
 ## 2.1 Atores de Casos de Uso
 | **O problema seria** | **A dificuldade no controle das informações quanto à vida acadêmica dos alunos** |
