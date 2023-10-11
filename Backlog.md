@@ -6,6 +6,8 @@
 | US04  | Eu, como monitora da tarde, desejo visualizar quais professores irão ocupar os laboratórios| 0|
 | US05  | Eu, como monitora da noite, desejo visualizar quais professores irão ocupar os laboratórios| 0|
 | US06  | Eu, como monitor da manhã, desejo visualizar quais professores irão ocupar os laboratórios| 0|
+| US07  | Eu, como monitor da faxineiro, desejo visualizar quem está com a chave, para a buscar quando for limpar os laboratórios| 0|
+
 
 
 # Planejamento da Release
