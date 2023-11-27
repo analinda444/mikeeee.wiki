@@ -22,3 +22,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC03 - Manter usuários | Criar, alterar ou deletar usuários |
 | UC04 - Autorizações | Registrar autorizações |
 | UC05 - Transferir posse | Registrar novo portador das chaves |
+
+# 3. Visão Lógica
+## 3.1 Classe
+
