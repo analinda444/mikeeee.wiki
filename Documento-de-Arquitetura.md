@@ -35,5 +35,32 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 **Classe:** Posse
 
 **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
+* Criar um objeto usuário com os dados repassados.
+* Criar um objeto chave com os dados repassados.
+* Verificar se o usuário existe
+* Verificar se a chave existe
+* Verificar autorização do usuário para a posse da chave
+* Verificar se a chave está disponível
 
+**Responsabilidade**: emaberto() - Listar as chaves não devolvidas.
+* Verificar quais chaves estão disponíveis 
+* Verificar as posses sem data de devolução
+* Listar posses em abertos
+
+**Responsabilidade:** retirar() - Tirar posse.
+* Verificar usuários com posse de chave.
+
+**Responsabilidade:** notificar() - Notificar modificações.
+* Verificar chaves disponíveis
+* Verificar as posses das chaves
+* Notificar modificações na posse das chaves
+
+**Responsabilidade:** transferir() - Transferir posse de chaves
+* Verificar a posse das chaves
+* Transferir a posse das chaves entre usuários distintos
+
+**Responsabilidade:** pesquisar() - Pesquisar posses.
+* Verificar chaves disponíveis
+* Verificar as posses das chaves
+* Listar usuários e as chaves que estão em sua posse
 
