@@ -1,3 +1,4 @@
+#Histórias de Usuário
 | Identificador  | História | Pontuação |
 | ------------- | ------------- | ------------- |
 | US01  | Nós, como monitores, desejamos visualizar o fluxo da posse das chaves.| 0
@@ -11,9 +12,9 @@
 
 
 # Planejamento da Release
-## Release 01 - Visualizar os boletins Aluno
+## Release 01 - Visualizar o fluxo de chaves
 
 ### Histórias
-- US01 - visualizar fluxo das chaves
-- US02 - visualizar alunos autorizados
-- US03 - visualizar uso dos laboratórios
+- US01 - Manter chaves
+- US02 - Manter usuários
+- US03 - Visualizar autorização
